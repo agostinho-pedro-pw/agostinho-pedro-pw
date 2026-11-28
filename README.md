@@ -1,16 +1,33 @@
-## Hi there 👋
+# Olá! Sou o Agostinho 👋
 
-<!--
-**agostinho-pedro-pw/agostinho-pedro-pw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+||| Desenvolvedor apaixonado por tecnologia, movido pela curiosidade e pelo desejo de resolver problemas.  
+|| Transformo ideias em projetos com PHP, Laravel e MySQL.  
+| Estou sempre a aprender e a desenvolver soluções digitais úteis.
 
-Here are some ideas to get you started:
+## Encontra-me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://github.com/agostinho-francisco-pw">
+    <img src="https://skillicons.dev/icons?i=github" height="70" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/TEU-PERFIL/">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="70" alt="LinkedIn" />
+  </a>
+  <a href="https://wa.me/TEUNUMERO">
+    <img src="https://img.icons8.com/color/96/whatsapp--v1.png" height="70" alt="WhatsApp" />
+  </a>
+</p>
+
+## | Tecnologias e ferramentas
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=laravel,php,python,mysql,html,css,js,bootstrap&perline=8" height="90" alt="Laravel, PHP, Python, MySQL, HTML, CSS, JavaScript e Bootstrap" />
+</p>
+
+## | A construir o meu caminho na tecnologia
+
+> Cada projeto é uma oportunidade para aprender, experimentar e criar soluções que transformam ideias em realidade.
+
+**Actualmente a explorar:** PHP · Laravel · MySQL · Python
+
+## 👋 Até breve!
